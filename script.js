@@ -85,5 +85,5 @@ input.addEventListener('keydown', function (e) {
   }
 });
 
-// ===== 6. Inicialização =====
+// ** 6. Inicialização **
 atualizarContador();
